@@ -72,7 +72,7 @@ Unlike traditional crowd-sourced solutions (such as SponsorBlock) that depend on
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/skipit.git
+   git clone https://github.com/GaneshMahanti/skipit.git
    cd skipit
    ```
 
