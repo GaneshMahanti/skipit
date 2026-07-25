@@ -1,0 +1,28 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+dist/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and LLM tool settings
+.claude/
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp

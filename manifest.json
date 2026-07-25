@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "SkipIt - AI YouTube Sponsor Skipper",
+  "version": "0.1.0",
+  "description": "Dynamic, local-only sponsor detection and skipping for YouTube using Python (Pyodide/PyScript).",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["vendor/*", "vendor/*/*", "injected.js", "brain.py"],
+      "matches": ["*://*.youtube.com/*"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval' wasm-unsafe-eval; object-src 'self';"
+  }
+}
+
